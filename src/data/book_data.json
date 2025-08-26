@@ -1,0 +1,164 @@
+{
+    "books" : [
+    {
+        "BookSID": "LIBc27459bc-34d0-4e2f-9670-773d659bfba3",
+        "Title": "asdfghjkl;",
+        "Author": "asdfghjk",
+        "ISBN": "123456789",
+        "PublishedYear": 8909,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB9ff65df8-f656-4b0e-b42a-7a4a6eb29c7c",
+        "Title": "string",
+        "Author": "string",
+        "ISBN": "string",
+        "PublishedYear": 0,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB97869211-1a83-4be9-afd6-dfe27bbd7f7e",
+        "Title": "uiuio",
+        "Author": "Asda",
+        "ISBN": "1234456",
+        "PublishedYear": 200,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB49b05e9f-ebdd-4165-8d25-3e9766a2cf8b",
+        "Title": "nisarg12",
+        "Author": "nisarg34",
+        "ISBN": "12345678",
+        "PublishedYear": 2019,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB040",
+        "Title": "The Psychology of Money",
+        "Author": "Nisarg",
+        "ISBN": "9780857197689",
+        "PublishedYear": 1019,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB039",
+        "Title": "21 Lessons for the 21st Century",
+        "Author": "Yuval Noah Harari",
+        "ISBN": "9780525512172",
+        "PublishedYear": 2018,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB038",
+        "Title": "Homo Deus: A Brief History of Tomorrow",
+        "Author": "Yuval Noah Harari",
+        "ISBN": "9780062464316",
+        "PublishedYear": 2015,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB037",
+        "Title": "Sapiens: A Brief History of Humankind",
+        "Author": "Yuval Noah Harari",
+        "ISBN": "9780062316097",
+        "PublishedYear": 2011,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB035",
+        "Title": "Steve Jobs",
+        "Author": "Walter Isaacson",
+        "ISBN": "9781451648539",
+        "PublishedYear": 2011,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB034",
+        "Title": "Becoming",
+        "Author": "Michelle Obama",
+        "ISBN": "9781524763138",
+        "PublishedYear": 2018,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB033",
+        "Title": "Educated",
+        "Author": "Tara Westover",
+        "ISBN": "9780399590504",
+        "PublishedYear": 2018,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB032",
+        "Title": "The Midnight Library",
+        "Author": "Matt Haig",
+        "ISBN": "9780525559474",
+        "PublishedYear": 2020,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB030",
+        "Title": "A Thousand Splendid Suns",
+        "Author": "Khaled Hosseini",
+        "ISBN": "9781594483851",
+        "PublishedYear": 2007,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB029",
+        "Title": "The Kite Runner",
+        "Author": "Khaled Hosseini",
+        "ISBN": "9781594631931",
+        "PublishedYear": 2003,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB028",
+        "Title": "A Dance with Dragons",
+        "Author": "George R.R. Martin",
+        "ISBN": "9780553801477",
+        "PublishedYear": 2011,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB027",
+        "Title": "A Feast for Crows",
+        "Author": "George R.R. Martin",
+        "ISBN": "9780553801507",
+        "PublishedYear": 2005,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB025",
+        "Title": "A Clash of Kings",
+        "Author": "George R.R. Martin",
+        "ISBN": "9780553108033",
+        "PublishedYear": 1998,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB024",
+        "Title": "A Game of Thrones",
+        "Author": "George R.R. Martin",
+        "ISBN": "9780553103540",
+        "PublishedYear": 1996,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB022",
+        "Title": "It",
+        "Author": "Stephen King",
+        "ISBN": "9781501142970",
+        "PublishedYear": 1986,
+        "BorrowedStatus": 1
+    },
+    {
+        "BookSID": "LIB021",
+        "Title": "The Shining",
+        "Author": "Stephen King",
+        "ISBN": "9780307743657",
+        "PublishedYear": 1977,
+        "BorrowedStatus": 1
+    }
+]
+}
