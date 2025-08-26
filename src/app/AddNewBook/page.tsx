@@ -54,7 +54,6 @@ export default function AddNewBook() {
 
 
     return (
-       //create the form to add the new book
         <div className="py-12 bg-gray-900 min-h-screen flex justify-center items-center">
             <div className="bg-white dark:bg-zinc-900 shadow-lg rounded-2xl p-8 max-w-lg w-full text-center">
                 <h2 className="text-2xl font-bold text-black dark:text-white mb-4">
